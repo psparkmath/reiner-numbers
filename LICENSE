@@ -1,0 +1,37 @@
+PROPOSED REUSE TERMS FOR THE AUTHOR'S APPROVAL BEFORE PUBLIC RELEASE
+
+The author intends these research materials to support independent reuse. Before
+publishing the repository, confirm the following proposed licensing arrangement,
+remove this approval notice, and change the README wording from "proposed reuse
+terms" to "reuse terms". No license for the separate manuscript is implied.
+
+Code in code/ — MIT License
+
+Copyright (c) 2026 Poo-Sung Park
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Data and authored documentation — Creative Commons Attribution 4.0 International
+(CC BY 4.0), to the extent rights subsist and the author can license them.
+https://creativecommons.org/licenses/by/4.0/
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+This proposed license applies to data/, docs/, README.md, OPEN-PROBLEMS.md,
+and RESEARCH-NOTES.md. It does not apply to third-party works or the companion
+manuscript, which is not included. Please acknowledge the source and version.

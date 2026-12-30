@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this repository and the companion paper if you use these materials. Identify the release or commit used."
+title: "Reiner Numbers: Code, Data, and Open Problems"
+authors:
+  - family-names: Park
+    given-names: Poo-Sung
+    affiliation: Kyungnam University
+type: software
+version: "1.0.0"
+date-released: 2026-12-30
+repository-code: "https://github.com/psparkmath/reiner-numbers"
