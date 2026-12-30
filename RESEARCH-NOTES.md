@@ -10,14 +10,14 @@ An eventual family has $D=b-q$, least positive residues $h_j\equiv ab^j\pmod D$ 
 
 ### Counting and Fourier components (elementary deduction)
 
-If $\mathcal F_b$ denotes the set of nontrivial eventual families, then for sufficiently large $n$,
+If $\mathcal F_b$ denotes the set of nontrivial eventual families, then for sufficiently large $n$, using the Iverson bracket $[E]$ (1 if $E$ is true, 0 otherwise),
 
 ```math
-R_b^*(n)=\sum_{f\in\mathcal F_b}\mathbf 1_{n\equiv s_f\pmod{T_f}},\qquad
+R_b^*(n)=\sum_{f\in\mathcal F_b}[n\equiv s_f\pmod{T_f}],\qquad
 \mu_b=\sum_{f\in\mathcal F_b}1/T_f.
 ```
 
-Let $Q$ be the least common multiple of their periods (1 for an empty set). Expanding the indicators in the $Q$-point discrete Fourier transform shows that for each divisor $d>1$ of $Q$ the Fourier coefficient of the character $n\mapsto e^{2\pi i n/d}$ is
+Let $Q$ be the least common multiple of their periods (1 for an empty set). Expanding the Iverson brackets in the $Q$-point discrete Fourier transform shows that for each divisor $d>1$ of $Q$ the Fourier coefficient of the character $n\mapsto e^{2\pi i n/d}$ is
 
 ```math
 C_d=\sum_{f:d\mid T_f}\frac{e^{-2\pi i s_f/d}}{T_f}.
